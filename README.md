@@ -1,6 +1,15 @@
-# Warhammer Storm · Materials
+# Warhammer Storm · Materials 2.0
 
-[Demoscene](https://github.com/labaznov?tab=repositories&q=topic%3Ademoscene) · [Warhammer Storm](https://github.com/labaznov/warhammer-storm) · [Motion](https://github.com/labaznov/warhammer-storm-motion) · [Contacts](https://github.com/labaznov/warhammer-storm-contacts)
+[Demoscene](https://github.com/labaznov?tab=repositories&q=topic%3Ademoscene) · [Storm](https://github.com/labaznov/warhammer-storm) · [Motion](https://github.com/labaznov/warhammer-storm-motion) · [Contacts](https://github.com/labaznov/warhammer-storm-contacts) · [Characters](https://github.com/labaznov/warhammer-storm-characters) · [Environment](https://github.com/labaznov/warhammer-storm-environment)
+
+## Version 2.0
+
+The five physical presets remain unchanged. Two new GLSL modules give the surface a separate visual response.
+
+- [textile.glsl](textile.glsl) changes dyed thread, wet nap, worn edges and the normal in material coordinates. The leader uses a distinct short wool treatment.
+- [skin.glsl](skin.glsl) supplies face grain, highlights and eye motion for a visible face.
+
+These are shader fragments. Use the [2.0 shader host](https://github.com/labaznov/warhammer-storm/tree/storm-2/storm2). It expands the `//TEXTILE` and `//SKIN` markers in `world.frag`, provides the varyings and light functions, and binds the noise and reflection textures. The C++ presets and examples still build without OpenGL.
 
 Five material presets for an animated costume. The same values govern how far metal hardware gives way, how fabric compresses, and how long a fold remembers pressure.
 
